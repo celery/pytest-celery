@@ -28,7 +28,7 @@ Code Generation
 
 The Celery worker container is being created with a special volume that contains testing infrastructure code, in addition to
 the tasks modules and signal handlers modules that are being injected into the worker container from the test environment. It uses
-strightforward regeneration of the code, to inject testing infrastructure into the worker container at runtime.
+straightforward regeneration of the code, to inject testing infrastructure into the worker container at runtime.
 
 Initial Content
 ~~~~~~~~~~~~~~~
@@ -179,7 +179,7 @@ or remain ``None`` if no changes are made to ``app.conf``.
 Mounting ``src``
 ~~~~~~~~~~~~~~~~
 
-To access your project's source code from the worker container, you can mount your code to the the ``/src`` directory like this:
+To access your project's source code from the worker container, you can mount your code to the ``/src`` directory like this:
 
 .. code-block:: python
 
@@ -206,7 +206,7 @@ Architecture Injection
 Every Celery based project has its own tech stack, and the plugin is designed to be flexible enough to accommodate most standard tech stacks.
 The :ref:`built-in components <built-in-components>` provides a starting platform for replacing the default components with your own.
 
-To inject your own architecture, implement every :ref:`layer <components-layers>` of the the built-in component you want to replace.
+To inject your own architecture, implement every :ref:`layer <components-layers>` of the built-in component you want to replace.
 
 We will use the :ref:`examples_myworker` example to demonstrate how to do exactly that and replace the built-in worker with a custom one.
 
